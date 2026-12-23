@@ -1,0 +1,4 @@
+.cursor/mcp.json:1  bearer-header  EXAM...(29 chars)  [readable by other users]
+.mcp.json:5  assigned-secret  EXAM...(26 chars)  [readable by other users]
+.mcp.json:6  url-password  nota...(12 chars)  [readable by other users]
+3 finding(s) in 2 config file(s)
